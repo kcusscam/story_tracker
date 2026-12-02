@@ -18,6 +18,10 @@ over is fine. Record how long you actually spent in `NOTES.md`. If you're well p
 and still not done, stop and write down where you got to. We'd much rather see four
 parts done well and understood than everything rushed.
 
+**Work in Git and commit as you go.** Clone the repository and push to your own private
+repo, as described in `README.md`. Commit regularly as you finish pieces. We'll read the
+history, and seeing how you built it up is as useful to us as the finished code.
+
 **AI tools are allowed, with one firm expectation.** Use them the way you'd use
 documentation or a senior colleague: to explain a concept, help with a specific
 piece, or get unstuck. Don't use them to generate the whole solution. In a follow-up
@@ -195,9 +199,15 @@ calculation.
 
 ## What to hand back
 
-1. The project folder, zipped (leave out `bin/`, `obj/`, and `wwwroot/js/`), or a link to a Git repo.
+Everything goes in your private GitHub repository (with **kcusscam** invited as a
+collaborator). When you're done, push to `main` and send us the link. It should contain:
+
+1. Your code, with the commit history from while you worked.
 2. `NOTES.md`, filled in. Keep it short.
-3. The `screenshots/` folder from Part 7.
+3. The `screenshots/` folder from Part 7, committed to the repo.
+
+`bin/`, `obj/`, `wwwroot/js/`, and the database are already in `.gitignore`, so you
+don't need to do anything to leave them out.
 
 ## What we're looking for
 

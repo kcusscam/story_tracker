@@ -4,16 +4,45 @@ Read this first, then read **ASSIGNMENT.md**.
 
 ## Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download). That's the only thing to install.
+- [.NET 10 SDK](https://dotnet.microsoft.com/download).
+- [Git](https://git-scm.com/downloads) and a GitHub account.
 - An editor. VS Code with the **C# Dev Kit** extension is set up for this project.
   Visual Studio or Rider also work.
 
 TypeScript is compiled by the `Microsoft.TypeScript.MSBuild` NuGet package as part of
 the normal .NET build, so you don't need Node.js or npm.
 
+## Get the code
+
+1. Create a new **private** repository on your own GitHub account, for example
+   `story-tracker`. Leave it empty (no README, .gitignore, or license).
+2. Clone the exercise and point it at your repository:
+
+   ```bash
+   git clone https://github.com/kcusscam/story_tracker.git story-tracker
+   cd story-tracker
+   git remote rename origin upstream
+   git remote add origin https://github.com/<your-username>/story-tracker.git
+   git push -u origin main
+   ```
+
+3. In your repository's **Settings → Collaborators**, invite **kcusscam** so we can see it.
+
+Please **don't fork** the repository. Forks of a public repository are public, and we
+don't want other candidates to see your work.
+
+## Commit as you go
+
+We read your commit history, so please commit regularly rather than once at the end.
+For example, commit after each part, or whenever something starts working. Small,
+honest commits with short messages ("Import skips unknown reporters") are perfect.
+Work-in-progress and dead ends are fine. Please don't squash or rewrite history.
+Push whenever you like. Whatever is on `main` in your repository when you hand it back
+is what we'll review.
+
 ## First run
 
-From this folder:
+From the `story-tracker` folder:
 
 ```bash
 dotnet tool restore     # installs the EF Core CLI (dotnet ef) for this project
