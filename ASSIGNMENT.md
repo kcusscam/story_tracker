@@ -18,9 +18,10 @@ over is fine. Record how long you actually spent in `NOTES.md`. If you're well p
 and still not done, stop and write down where you got to. We'd much rather see four
 parts done well and understood than everything rushed.
 
-**Work in Git and commit as you go.** Clone the repository and push to your own private
-repo, as described in `README.md`. Commit regularly as you finish pieces. We'll read the
-history, and seeing how you built it up is as useful to us as the finished code.
+**Work in Git and commit as you go.** Clone the repository, work on your own branch,
+and hand in with a pull request, as described in `README.md`. Commit regularly as you
+finish pieces. We'll read the history, and seeing how you built it up is as useful to
+us as the finished code. Using Git well is part of what we're looking at.
 
 **AI tools are allowed, with one firm expectation.** Use them the way you'd use
 documentation or a senior colleague: to explain a concept, help with a specific
@@ -199,12 +200,12 @@ calculation.
 
 ## What to hand back
 
-Everything goes in your private GitHub repository (with **kcusscam** invited as a
-collaborator). When you're done, push to `main` and send us the link. It should contain:
+A **pull request** from your branch into `main` on kcusscam/story_tracker (don't merge
+it), with a short description of what you did. Send us the link. The branch should contain:
 
 1. Your code, with the commit history from while you worked.
 2. `NOTES.md`, filled in. Keep it short.
-3. The `screenshots/` folder from Part 7, committed to the repo.
+3. The `screenshots/` folder from Part 7, committed to the branch.
 
 `bin/`, `obj/`, `wwwroot/js/`, and the database are already in `.gitignore`, so you
 don't need to do anything to leave them out.

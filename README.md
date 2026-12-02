@@ -14,22 +14,15 @@ the normal .NET build, so you don't need Node.js or npm.
 
 ## Get the code
 
-1. Create a new **private** repository on your own GitHub account, for example
-   `story-tracker`. Leave it empty (no README, .gitignore, or license).
-2. Clone the exercise and point it at your repository:
+You'll receive a GitHub invitation to collaborate on **kcusscam/story_tracker**. Accept
+it first (check your email or https://github.com/notifications), then:
 
-   ```bash
-   git clone https://github.com/kcusscam/story_tracker.git story-tracker
-   cd story-tracker
-   git remote rename origin upstream
-   git remote add origin https://github.com/<your-username>/story-tracker.git
-   git push -u origin main
-   ```
+1. Clone the repository.
+2. Create your own branch off `main` to work on, e.g. `solution/<your-name>`.
+   **Don't commit to `main`.**
 
-3. In your repository's **Settings → Collaborators**, invite **kcusscam** so we can see it.
-
-Please **don't fork** the repository. Forks of a public repository are public, and we
-don't want other candidates to see your work.
+How you do this is up to you (command line, VS Code, GitHub Desktop, etc.). Using Git
+is part of the exercise.
 
 ## Commit as you go
 
@@ -37,12 +30,17 @@ We read your commit history, so please commit regularly rather than once at the 
 For example, commit after each part, or whenever something starts working. Small,
 honest commits with short messages ("Import skips unknown reporters") are perfect.
 Work-in-progress and dead ends are fine. Please don't squash or rewrite history.
-Push whenever you like. Whatever is on `main` in your repository when you hand it back
-is what we'll review.
+Push your branch to GitHub as you go, so your work is backed up.
+
+## Handing it in
+
+When you're done, open a **pull request** from your branch into `main`. Give it a clear
+title, and use the description to summarize what you built and anything that's
+unfinished. Then send us the link. Don't merge it; we'll review it there.
 
 ## First run
 
-From the `story-tracker` folder:
+From the folder you cloned into:
 
 ```bash
 dotnet tool restore     # installs the EF Core CLI (dotnet ef) for this project
