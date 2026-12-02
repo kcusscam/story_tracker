@@ -424,3 +424,15 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+## StoryTracker project-specific
+bin/
+obj/
+wwwroot/js/
+App_Data/*.db
+App_Data/*.db-shm
+App_Data/*.db-wal
+App_Data/export/*.json
+.vs/
+.idea/
+*.user

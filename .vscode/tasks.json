@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile TypeScript",
+      "detail": "Recompiles client/*.ts to wwwroot/js. Safe to run while the app is running.",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["msbuild", "StoryTracker.csproj", "-nologo", "-v:q", "-t:SetTscExecutable;RunTscCompile"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": "$msCompile",
+      "presentation": { "reveal": "silent", "clear": true }
+    },
+    {
+      "label": "Build",
+      "detail": "Full build: C# and TypeScript.",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "StoryTracker.csproj", "-nologo"],
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

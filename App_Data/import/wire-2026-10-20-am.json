@@ -1,0 +1,51 @@
+{
+  "source": "Statehouse Wire Desk",
+  "exportedAt": "2026-12-01T13:05:00Z",
+  "stories": [
+    {
+      "externalId": "WD-1001",
+      "headline": "Legislative panel weighs heating aid expansion",
+      "section": "Politics",
+      "status": "Assigned",
+      "dueDate": "2027-01-08",
+      "targetWordCount": 1400,
+      "reporterEmail": "dana.whitcomb@example.com"
+    },
+    {
+      "externalId": "WD-1002",
+      "headline": "Mill site redevelopment draws three bidders",
+      "section": "Business",
+      "status": "InProgress",
+      "dueDate": "2026-12-04",
+      "targetWordCount": 2100,
+      "reporterEmail": "marcus.ouellette@example.com"
+    },
+    {
+      "externalId": "WD-1003",
+      "headline": "Penobscot River alewife counts hit record",
+      "section": "Environment",
+      "status": "Assigned",
+      "dueDate": "2026-12-24",
+      "targetWordCount": 1800,
+      "reporterEmail": "priya.raman@example.com"
+    },
+    {
+      "externalId": "WD-1004",
+      "headline": "Black Bears open season against conference rival",
+      "section": "Sports",
+      "status": "Filed",
+      "dueDate": "2026-12-03",
+      "targetWordCount": 800,
+      "reporterEmail": "sam.thibodeau@example.com"
+    },
+    {
+      "externalId": "WD-1008",
+      "headline": "Downtown parking study results released",
+      "section": "Business",
+      "status": "InProgress",
+      "dueDate": "2026-11-30",
+      "targetWordCount": 1000,
+      "reporterEmail": "marcus.ouellette@example.com"
+    }
+  ]
+}

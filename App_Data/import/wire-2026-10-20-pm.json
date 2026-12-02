@@ -1,0 +1,42 @@
+{
+  "source": "Statehouse Wire Desk",
+  "exportedAt": "2026-12-01T21:40:00Z",
+  "stories": [
+    {
+      "externalId": "WD-1005",
+      "headline": "Ice storm preparedness: what towns learned",
+      "section": "Environment",
+      "status": "Assigned",
+      "dueDate": "2027-02-16",
+      "targetWordCount": 2400,
+      "reporterEmail": "priya.raman@example.com"
+    },
+    {
+      "externalId": "WD-1003",
+      "headline": "Penobscot River alewife counts hit record (updated)",
+      "section": "Environment",
+      "status": "Assigned",
+      "dueDate": "2026-12-24",
+      "targetWordCount": 1800,
+      "reporterEmail": "priya.raman@example.com"
+    },
+    {
+      "externalId": "WD-1006",
+      "headline": "Ferry fare hike hearing set for island towns",
+      "section": "Politics",
+      "status": "Assigned",
+      "dueDate": "2026-12-16",
+      "targetWordCount": 900,
+      "reporterEmail": "jordan.pike@example.com"
+    },
+    {
+      "externalId": "WD-1007",
+      "headline": "Small business lending slows in rural counties",
+      "section": "Business",
+      "status": "Assigned",
+      "dueDate": "2027-01-11",
+      "targetWordCount": 3500,
+      "reporterEmail": "marcus.ouellette@example.com"
+    }
+  ]
+}
